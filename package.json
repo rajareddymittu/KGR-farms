@@ -1,0 +1,24 @@
+{
+  "name": "KGR Agro Farms  Website",
+  "description": "Premium Agricultural Products from Andhra Pradesh",
+  "version": "1.0.0",
+  "author": "KGR Agro Farms ",
+  "homepage": "https://kgrfarms.netlify.app",
+  "keywords": [
+    "agriculture",
+    "farming",
+    "maize",
+    "paddy",
+    "millet",
+    "pulses",
+    "andhra pradesh",
+    "organic farming"
+  ],
+  "build": {
+    "publish": ".",
+    "command": "echo 'Static site - no build required'"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

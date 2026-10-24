@@ -1,0 +1,19 @@
+# Netlify redirects file for KGR Agro Farms  website
+
+# Handle form submissions
+/success /index.html?success=true 200
+
+# 404 redirects to home page
+/* /index.html 404
+
+# Cache static assets
+/css/* /css/:splat 200! Cache-Control: max-age=31536000
+/js/* /js/:splat 200! Cache-Control: max-age=31536000
+/images/* /images/:splat 200! Cache-Control: max-age=31536000
+
+# Security headers
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  X-XSS-Protection: 1; mode=block
+  Referrer-Policy: strict-origin-when-cross-origin
